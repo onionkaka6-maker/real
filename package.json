@@ -1,0 +1,43 @@
+{
+  "name": "minecraft-developer-portfolio",
+  "version": "1.0.0",
+  "description": "A modern portfolio website for Minecraft server and plugin developers",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server .",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Deploy using Netlify, GitHub Pages, or your preferred platform'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "minecraft",
+    "portfolio",
+    "developer",
+    "plugin",
+    "server",
+    "lifesteal",
+    "java",
+    "web",
+    "responsive"
+  ],
+  "author": "Rishabh Sharma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/minecraft-portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/minecraft-portfolio/issues"
+  },
+  "homepage": "https://yourusername.github.io/minecraft-portfolio",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
